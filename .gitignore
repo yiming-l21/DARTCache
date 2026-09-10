@@ -1,0 +1,51 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Secrets / environment files
+.env
+.env.*
+*.pem
+*.key
+
+# Generated runs and traces
+D2Edit_outputs/
+D2Edit_final/
+MagicBrush_output/
+TEdBench_output/
+EditBench_output/
+DARTCache_outputs/
+*.log
+
+# Local scratch artifacts
+tmp/
+outputs/
+data/
+
+# Keep model/data directories local by default. The current workspace may contain
+# symlinks or small benchmark subsets, but large replacements should not be committed.
+weights/*
+!weights/.gitkeep
+
+# Model weights (safetensors, checkpoints) in any location
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Datasets and prepared benchmark images
+*.parquet
+**/annotation_images/
+**/masks/
+**/references_generated/
+**/references_natural/
+**/masks_generated/
+**/masks_natural/
+
+# Generated evaluation artifacts
+**/source/
+**/imagic_edited/
+**/shard*/
+**/pred_tensors/
+.venv/
